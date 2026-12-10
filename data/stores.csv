@@ -1,0 +1,6 @@
+store_id,store_name,city,province,region
+ST01,Calgary Downtown,Calgary,Alberta,West
+ST02,Edmonton Central,Edmonton,Alberta,West
+ST03,Vancouver Mall,Vancouver,British Columbia,Pacific
+ST04,Toronto Centre,Toronto,Ontario,East
+ST05,Ottawa Market,Ottawa,Ontario,East

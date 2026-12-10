@@ -1,0 +1,9 @@
+product_id,product_name,category,brand,unit_cost,unit_price,supplier_id
+P001,Wireless Mouse,Electronics,LogiCo,18.0,29.99,SUP01
+P002,USB-C Cable,Electronics,ConnectX,5.0,12.99,SUP02
+P003,Coffee Maker,Home,BrewWell,32.0,59.99,SUP03
+P004,Water Bottle,Lifestyle,Hydra,8.0,19.99,SUP02
+P005,Desk Lamp,Home,BrightHome,14.0,34.99,SUP03
+P006,Notebook Set,Stationery,WriteOn,3.0,8.99,SUP01
+P007,Bluetooth Speaker,Electronics,SoundMax,25.0,49.99,SUP02
+P008,Backpack,Lifestyle,TrailPack,22.0,44.99,SUP03
